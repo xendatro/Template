@@ -2,6 +2,7 @@
 
 This document describes the architecture, patterns, and conventions used in this Roblox game template for LLM reference.
 
+
 ---
 
 ## Project Structure
